@@ -22,7 +22,3 @@ Passionate about technology and always eager to learn, I'm currently pursuing my
 
 - Exploring new technologies and frameworks
 - Expanding my system programming toolkit
-
-## 📫 Let’s Connect!
-
-I'm always open to collaboration, learning opportunities, and networking with fellow enthusiasts. Feel free to reach out!
