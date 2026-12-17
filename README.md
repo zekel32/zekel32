@@ -11,9 +11,6 @@ Passionate about technology and always eager to learn, I'm currently pursuing my
 - **Web Development:**  
   Building functional, modern web applications—front to back.
 
-- **Python Enthusiast:**  
-  Python is my go-to language for scripting, automation, and rapid prototyping.
-
 ## 💼 Experience
 
 - **Zeta Solutions**  
